@@ -1,0 +1,1 @@
+const u=[{size:1e3,suffix:"k"},{size:1e6,suffix:"M"},{size:1e9,suffix:"B"},{size:1e12,suffix:"T"}],n=e=>Math.round(e*10)/10;function o(e){if(!(e>=1e3))return`${e}`;let f="";for(const{size:i,suffix:t}of u){const s=n(e/i);if(f=`${s}${t}`,s<1e3)break}return f}export{o as f};

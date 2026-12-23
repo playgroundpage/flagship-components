@@ -1,0 +1,1 @@
+import{j as t}from"./index-Dp_OZhUB.js";import{T as s}from"./text-shimmer-Dsxbbwjx.js";import"./utils-CLIlvrWG.js";function i(){return t.jsxs("div",{className:"flex flex-col gap-4",children:[t.jsx(s,{duration:2,className:"text-sm",children:"Processing data"}),t.jsx(s,{duration:6,className:"text-sm",children:"Analyzing patterns"})]})}export{i as TextShimmerCustomDuration};

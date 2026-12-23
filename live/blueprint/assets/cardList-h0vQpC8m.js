@@ -1,0 +1,1 @@
+import{r as i,c as m,bA as d,aE as n,bB as C,j as E,aB as p,b as R}from"./index-BTS5f1Up.js";import{C as f}from"./card-B4oxh0cr.js";const A=i.forwardRef((s,a)=>{const{bordered:r=!0,className:e,children:t,compact:o=!1,...c}=s,l=m(e,d,{[C]:r,[n]:o});return E.jsx(f,{role:"list",elevation:p.ZERO,className:l,...c,ref:a,children:t})});A.displayName=`${R}.CardList`;export{A as C};

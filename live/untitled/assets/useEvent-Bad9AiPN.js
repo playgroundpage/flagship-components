@@ -1,0 +1,1 @@
+import{b as $,V as o}from"./useHover-HP7tElqi.js";import{r as u}from"./index-o5PeKlcI.js";function b(f,r,t,a){let c=$(t),e=t==null;u.useEffect(()=>{if(!(e||f.current==null))return o(f.current,r,c,a)},[f,r,a,e])}export{b as $};

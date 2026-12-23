@@ -1,0 +1,1 @@
+import{j as i}from"./index-CmF9vXqv.js";import{S as t}from"./spinning-text-DfaNFAo2.js";import"./utils-d2XQ1MEC.js";import"./proxy-Ce0xXVdt.js";function s(){return i.jsx(t,{radius:7,fontSize:1,duration:6,transition:{ease:"easeInOut",repeat:1/0},className:"font-mono",children:"motion-primitives • motion-primitives • "})}export{s as SpinningTextCustomTransition};

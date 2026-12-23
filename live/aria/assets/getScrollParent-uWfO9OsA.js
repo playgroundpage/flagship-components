@@ -1,0 +1,1 @@
+import{i as o}from"./useKeyboard-Cm-AWw0v.js";import{$}from"./scrollIntoView-Tb5cv59w.js";function d(r,t){let e=r;for($(e,t)&&(e=o(e));e&&!$(e,t);)e=o(e);return e||document.scrollingElement||document.documentElement}export{d as $};

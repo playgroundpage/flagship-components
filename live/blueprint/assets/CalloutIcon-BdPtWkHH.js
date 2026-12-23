@@ -1,0 +1,1 @@
+import{j as i}from"./index-BTS5f1Up.js";import{C as t}from"./callout-YuMxqJ6K.js";function n(){return i.jsxs("div",{className:"stack",style:{width:"100%"},children:[i.jsx(t,{icon:"clean",intent:"primary",children:"This is a Callout with a custom icon."}),i.jsx(t,{icon:!1,intent:"primary",children:"This is a Callout with no icon."})]})}export{n as default};

@@ -1,0 +1,1 @@
+import{j as s}from"./index-DQK5KKkS.js";import{c as o}from"./index-BKEMurbe.js";function r({className:t,...e}){return s.jsx("div",{"data-slot":"skeleton",className:o("cn-skeleton animate-pulse",t),...e})}export{r as S};

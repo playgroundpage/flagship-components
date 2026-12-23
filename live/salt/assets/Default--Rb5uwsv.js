@@ -1,0 +1,1 @@
+import{j as t}from"./index-DinP48vE.js";import{S as r}from"./Slider-NnETV2Cd.js";import"./useFormFieldProps-BYidiYeV.js";import"./useControlled-C4ZDwDBQ.js";import"./makePrefixer-CBS7WdFM.js";import"./Text-Bs3DIqjj.js";const p=()=>t.jsx(r,{"aria-label":"Default",min:0,max:100,defaultValue:30,style:{width:"80%"}});export{p as Default};

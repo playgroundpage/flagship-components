@@ -1,0 +1,114 @@
+import{u as m}from"./SemanticIconProvider-Co3YmJPe.js";import{T as g}from"./Text-Bs3DIqjj.js";import{c as L}from"./capitalize-BvaVwY7B.js";import{m as y}from"./makePrefixer-CBS7WdFM.js";import{r as D}from"./renderProps-JItLlL_r.js";import{r as l,j as n,u as w,a as C,c as b}from"./index-DinP48vE.js";var A=`.saltLink {
+  --link-color: "inherit";
+  --link-color-hover: "inherit";
+  --link-color-active: "inherit";
+  --link-color-visited: var(--salt-content-foreground-visited, var(--link-color));
+  --link-color-focus: "inherit";
+  --link-focus-outlineColor: currentColor;
+
+  --link-fontFamily: var(--salt-text-fontFamily);
+}
+
+.saltLink-underlineDefault {
+  --link-textDecoration: var(--salt-typography-textDecoration-underline);
+  --link-textDecoration-hover: var(--salt-typography-textDecoration-none);
+  /* Active takes default */
+  --link-textDecoration-active: var(--link-textDecoration);
+  /* Focus takes hover */
+  --link-textDecoration-focus: var(--link-textDecoration-hover);
+  /* Visited takes default */
+  --link-textDecoration-visited: var(--link-textDecoration);
+}
+
+.saltLink-underlineNever {
+  --link-textDecoration: var(--salt-typography-textDecoration-none);
+  --link-textDecoration-hover: var(--salt-typography-textDecoration-none);
+}
+
+/* Main css class */
+.saltLink.saltText {
+  color: var(--link-color);
+  letter-spacing: var(--salt-text-letterSpacing);
+  text-decoration: var(--link-textDecoration);
+  font-family: var(--link-fontFamily);
+}
+
+/* Primary variant */
+.saltLink-primary {
+  --link-color: var(--salt-content-primary-foreground);
+  --link-color-hover: var(--salt-content-primary-foreground);
+  --link-color-active: var(--salt-content-primary-foreground);
+  --link-color-focus: var(--salt-content-primary-foreground);
+  --link-focus-outlineColor: var(--salt-focused-outlineColor);
+  --link-color-visited: var(--salt-content-foreground-visited, var(--link-color));
+}
+
+/* Secondary variant */
+.saltLink-secondary {
+  --link-color: var(--salt-content-secondary-foreground);
+  --link-color-hover: var(--salt-content-secondary-foreground);
+  --link-color-active: var(--salt-content-secondary-foreground);
+  --link-color-focus: var(--salt-content-secondary-foreground);
+  --link-focus-outlineColor: var(--salt-focused-outlineColor);
+  --link-color-visited: var(--salt-content-foreground-visited, var(--link-color));
+}
+
+.saltLink-accent {
+  --link-color: var(--salt-content-accent-foreground);
+  --link-color-hover: var(--salt-content-accent-foreground);
+  --link-color-active: var(--salt-content-accent-foreground);
+  --link-color-focus: var(--salt-content-accent-foreground);
+  --link-focus-outlineColor: var(--salt-focused-outlineColor);
+  --link-color-visited: var(--salt-content-foreground-visited, var(--link-color));
+}
+
+/* External link's icon */
+.saltLink .saltLink-icon {
+  margin-left: var(--salt-spacing-75);
+  margin-bottom: -2px;
+}
+
+/* Set color for visited link */
+.saltLink:visited {
+  color: var(--saltLink-color-visited, var(--link-color-visited));
+  text-decoration: var(--link-textDecoration-visited);
+}
+
+/* Set color for hovered link */
+.saltLink:hover {
+  color: var(--saltLink-color-hover, var(--link-color-hover));
+  text-decoration: var(--link-textDecoration-hover);
+}
+
+/* Set color for active link */
+.saltLink:active {
+  color: var(--saltLink-color-active, var(--link-color-active));
+  text-decoration: var(--link-textDecoration-active);
+}
+
+/* Set color for focused link */
+.saltLink:focus {
+  color: var(--saltLink-color-focus, var(--link-color-focus));
+  outline: var(--salt-focused-outline);
+  outline-color: var(--link-focus-outlineColor);
+  text-decoration: var(--link-textDecoration-focus);
+}
+
+/* Class for ADA content - visually hidden but accessible to screen readers.
+   Uses clip-path and prevents user selection so the text isn't included
+   when users copy the link's visible content. */
+.saltLink-externalLinkADA {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+  user-select: none;
+  -webkit-user-select: none;
+}
+`;const j=l.forwardRef(function({externalLinkContent:o,...i},a){const t=D("a",{...i,ref:a}),e=t.props;return e.target!=="_blank"||!o?t:l.cloneElement(t,void 0,n.jsxs(n.Fragment,{children:[e.children,o]}))}),r=y("saltLink"),R=l.forwardRef(function({IconComponent:o,href:i,className:a,children:t,color:e,variant:k,target:d="_self",underline:u="default",...f},p){const x=w();C({testId:"salt-link",css:A,window:x});const{ExternalIcon:h}=m(),c=k??e??"primary",s=o===void 0?h:o;return n.jsx(g,{as:j,className:b(r(),r(`underline${L(u)}`),{[r(c)]:c!=="inherit"},a),href:i,ref:p,target:d,color:"inherit",externalLinkContent:n.jsxs(n.Fragment,{children:[s&&n.jsx(s,{className:r("icon"),"aria-hidden":!0}),n.jsx("span",{className:r("externalLinkADA"),children:"Opens in a new tab"})]}),...f,children:t})});export{R as L};

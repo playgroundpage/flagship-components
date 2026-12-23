@@ -1,0 +1,1 @@
+import{j as n,I as t}from"./index-BTS5f1Up.js";import{L as r}from"./link-CqYnozDE.js";function a(){return n.jsxs(r,{href:"https://blueprintjs.com",target:"_blank",children:["Open in new tab ",n.jsx(t,{icon:"share"})]})}export{a as default};

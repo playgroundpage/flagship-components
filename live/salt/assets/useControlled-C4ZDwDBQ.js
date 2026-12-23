@@ -1,0 +1,1 @@
+import{r as e}from"./index-DinP48vE.js";function m({controlled:s,default:t,name:n,state:a="value"}){const{current:u}=e.useRef(s!==void 0),[r,i]=e.useState(t),f=s!==void 0?s:r,{current:o}=e.useRef(t);return e.useEffect(()=>{},[a,n,s]),e.useEffect(()=>{},[JSON.stringify(t,l)]),[f,e.useCallback(c=>{u||i(c)},[]),u]}function l(s,t){return e.isValidElement(t)?null:t}export{m as u};

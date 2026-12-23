@@ -1,0 +1,1 @@
+import{r as u}from"./index-DQK5KKkS.js";import{S as r}from"./useIsoLayoutEffect-C4OErAUN.js";let a=0;function f(t,e="mui"){const[s,n]=u.useState(t),c=t||s;return u.useEffect(()=>{s==null&&(a+=1,n(`${e}-${a}`))},[s,e]),c}const o=r.useId;function l(t,e){if(o!==void 0){const s=o();return t??(e?`${e}-${s}`:s)}return f(t,e)}function m(t){return l(t,"base-ui")}export{l as a,m as u};

@@ -1,0 +1,1 @@
+import{j as o,C as r}from"./index-BTS5f1Up.js";import{T as s}from"./tooltip-Clqakezn.js";const p=({snippet:t,...e})=>o.jsx(s,{content:o.jsx(r,{children:t}),...e,className:"docs-prop-code-tooltip",interactionKind:"hover",placement:"left",targetTagName:"div"});export{p as P};

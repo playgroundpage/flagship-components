@@ -1,0 +1,1 @@
+import{j as t,g as e}from"./index-BTS5f1Up.js";function u(){return t.jsxs("div",{className:"group",children:[t.jsx(e,{text:"Outlined",outlined:!0}),t.jsx(e,{text:"Primary",outlined:!0,intent:"primary"}),t.jsx(e,{text:"Disabled",outlined:!0,disabled:!0})]})}export{u as default};

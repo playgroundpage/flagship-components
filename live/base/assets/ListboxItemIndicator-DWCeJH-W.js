@@ -1,0 +1,1 @@
+import{r as o,j as s}from"./index-CC7P92Le.js";import{I as n}from"./ItemIndicator-BdVuJBMj.js";import{u as i}from"./ListboxItem-DiaMSxmN.js";const c=o.forwardRef(function(t,r){const e=i();return t.keepMounted||e?s.jsx(n,{...t,selected:e,ref:r}):null});export{c as L};

@@ -1,0 +1,1 @@
+import{j as t}from"./index-DinP48vE.js";import{S as e}from"./Switch-BWqfolLe.js";import"./useFormFieldProps-BYidiYeV.js";import"./makePrefixer-CBS7WdFM.js";import"./useControlled-C4ZDwDBQ.js";import"./CheckmarkSolid-60mY7N5Q.js";import"./Icon-Cxu4VBdx.js";const c=()=>t.jsx(e,{label:"Checked",defaultChecked:!0});export{c as DefaultChecked};

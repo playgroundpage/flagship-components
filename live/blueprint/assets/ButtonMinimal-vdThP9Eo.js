@@ -1,0 +1,1 @@
+import{j as t,g as i}from"./index-BTS5f1Up.js";function r(){return t.jsxs("div",{children:[t.jsx(i,{text:"Minimal",minimal:!0}),t.jsx(i,{text:"Primary",minimal:!0,intent:"primary"}),t.jsx(i,{text:"Disabled",minimal:!0,disabled:!0})]})}export{r as default};

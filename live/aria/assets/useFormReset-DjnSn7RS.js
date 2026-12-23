@@ -1,0 +1,1 @@
+import{$ as o}from"./useHover-IVEdoZ2D.js";import{r as d}from"./index-CPgNA43z.js";function $(r,a,t){let f=o(e=>{t&&!e.defaultPrevented&&t(a)});d.useEffect(()=>{let e=r?.current?.form;return e?.addEventListener("reset",f),()=>{e?.removeEventListener("reset",f)}},[r])}export{$};

@@ -1,0 +1,1 @@
+import{T as s}from"./Text-Bs3DIqjj.js";import{r as e,j as a}from"./index-DinP48vE.js";const n=e.forwardRef(function({children:o,...r},t){return a.jsx(s,{as:"code",ref:t,...r,children:o})});export{n as C};

@@ -1,0 +1,1 @@
+import{j as r}from"./index-CPgNA43z.js";import{a,b as e}from"./ColorWheel-CkaBf_iG.js";import{C as s}from"./ColorThumb-CuQZh5jR.js";function m(o){return r.jsxs(a,{...o,outerRadius:100,innerRadius:74,children:[r.jsx(e,{}),r.jsx(s,{})]})}export{m as C};

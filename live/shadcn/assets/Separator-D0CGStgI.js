@@ -1,0 +1,1 @@
+import{r as a}from"./index-DQK5KKkS.js";import{a as n}from"./useRenderElement-DqcFI-ZU.js";const u=a.forwardRef(function(e,t){const{className:i,render:m,orientation:r="horizontal",style:p,...o}=e;return n("div",e,{state:{orientation:r},ref:t,props:[{role:"separator","aria-orientation":r},o]})});export{u as S};

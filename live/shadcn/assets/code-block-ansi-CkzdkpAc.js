@@ -1,0 +1,8 @@
+import{j as t}from"./index-DQK5KKkS.js";import{u as e}from"./use-highlighted-code-B0RoKvGM.js";import{C as i,a as p,b as x,c as l,d as a,e as d,f as B}from"./code-block-xy9BR8zg.js";import{T as c}from"./terminal-DUtWSNd-.js";import"./index-B8k91cqS.js";import"./clsx-B-dksMZM.js";import"./index-BKEMurbe.js";import"./button-BliQpudA.js";import"./useButton-Wa-B2I-a.js";import"./floating-ui.utils.dom-BWgj7ynS.js";import"./useStableCallback-BKgzbFb0.js";import"./useIsoLayoutEffect-C4OErAUN.js";import"./useRenderElement-DqcFI-ZU.js";import"./icon-placeholder-CYrvXD4O.js";import"./createLucideIcon-LOlyaIM9.js";import"./check-D5-2K6Im.js";import"./chevron-down-_6Xqmwg5.js";import"./chevron-left-BreKkguX.js";import"./chevron-right-CkUSkY15.js";import"./circle-check-B3Al2OW6.js";import"./copy-BxM0_OPf.js";import"./info-KX7hfrdW.js";import"./minus-nHowOoPh.js";import"./search-Bo6URuV_.js";import"./triangle-alert-BeSn0mvU.js";import"./x-T7F3cm2u.js";const o=`$ pnpm test
+\x1B[32m✓\x1B[39m src/format.test.ts \x1B[2m(4 tests)\x1B[22m
+\x1B[32m✓\x1B[39m src/parse.test.ts \x1B[2m(7 tests)\x1B[22m
+\x1B[31m✗\x1B[39m src/stream.test.ts \x1B[2m(3 tests | 1 failed)\x1B[22m
+
+\x1B[31mAssertionError: expected 'hello' to be 'hello world'\x1B[39m
+
+Tests  \x1B[31m1 failed\x1B[39m | \x1B[32m13 passed\x1B[39m (14)`;function J(){const m=e(o,"ansi");return t.jsx("div",{className:"w-full max-w-md",children:t.jsxs(i,{children:[t.jsxs(p,{children:[t.jsxs(x,{children:[t.jsx(c,{}),"Terminal"]}),t.jsx(l,{children:t.jsx(a,{value:o.replace(/\x1b\[[\d;]*m/g,"")})})]}),t.jsx(d,{wrap:!0,children:m.map((r,s)=>t.jsx(B,{children:r},s))})]})})}export{J as CodeBlockAnsi};

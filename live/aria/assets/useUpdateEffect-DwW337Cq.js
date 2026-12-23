@@ -1,0 +1,1 @@
+import{$ as n}from"./useHover-IVEdoZ2D.js";import{r}from"./index-CPgNA43z.js";function i(u,e){const t=r.useRef(!0),f=r.useRef(null);let c=n(u);r.useEffect(()=>(t.current=!0,()=>{t.current=!1}),[]),r.useEffect(()=>{let s=f.current;t.current?t.current=!1:(!s||e.some((o,a)=>!Object.is(o,s[a])))&&c(),f.current=e},e)}export{i as $};

@@ -1,0 +1,1 @@
+import{j as r}from"./index-DinP48vE.js";import{L as o}from"./LinearProgress-CasSeABo.js";import"./Text-Bs3DIqjj.js";import"./makePrefixer-CBS7WdFM.js";const e=()=>r.jsx(o,{"aria-label":"Download",value:38});export{e as Linear};

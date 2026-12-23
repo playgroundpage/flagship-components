@@ -1,0 +1,1 @@
+import{c as e}from"./createLucideIcon-LOlyaIM9.js";const c=[["line",{x1:"19",x2:"10",y1:"4",y2:"4",key:"15jd3p"}],["line",{x1:"14",x2:"5",y1:"20",y2:"20",key:"bu0au3"}],["line",{x1:"15",x2:"9",y1:"4",y2:"20",key:"uljnxc"}]],i=e("Italic",c);export{i as I};

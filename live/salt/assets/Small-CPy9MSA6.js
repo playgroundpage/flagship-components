@@ -1,0 +1,1 @@
+import{j as r}from"./index-DinP48vE.js";import{S as o}from"./Spinner-3TbdJPzN.js";import"./useAriaAnnouncer-CsAr6vq1.js";import"./makePrefixer-CBS7WdFM.js";const t=()=>r.jsx(o,{"aria-label":"loading",disableAnnouncer:!0,size:"small"});export{t as Small};

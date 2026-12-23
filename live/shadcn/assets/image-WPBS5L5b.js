@@ -1,0 +1,1 @@
+import{R as o,j as r}from"./index-DQK5KKkS.js";const y=o.forwardRef(({src:e,fill:s,priority:a,quality:l,placeholder:m,blurDataURL:d,unoptimized:n,loader:p,...t},i)=>r.jsx("img",{ref:i,src:e?.src??e,...t,style:s?{position:"absolute",inset:0,width:"100%",height:"100%",...t.style}:t.style}));export{y as I};

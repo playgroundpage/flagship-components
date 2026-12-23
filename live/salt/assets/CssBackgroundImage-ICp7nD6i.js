@@ -1,0 +1,1 @@
+import{j as s}from"./index-DinP48vE.js";const a="AD",o=()=>s.jsxs(s.Fragment,{children:[s.jsx("div",{className:`saltCountry-${a}`}),s.jsx("div",{className:`saltCountrySharp-${a}`})]});export{o as CssBackgroundImage};

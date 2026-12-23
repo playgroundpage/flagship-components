@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/configure-pages@v6
       - name: Collect site files
-        run: mkdir _site && cp index.html data.js families.js app.js _site/
+        run: mkdir _site && cp -r index.html data.js families.js app.js live THIRD-PARTY-LICENSES.txt _site/
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site

@@ -1,0 +1,1 @@
+import{R as a,j as o}from"./index-DQK5KKkS.js";const R=a.forwardRef(({href:e,prefetch:t,replace:f,scroll:p,shallow:c,legacyBehavior:l,passHref:i,...r},s)=>o.jsx("a",{ref:s,href:typeof e=="string"?e:"#",...r}));export{R as L};

@@ -1,0 +1,1 @@
+import{j as r}from"./index-CmF9vXqv.js";import{S as e}from"./spinning-text-DfaNFAo2.js";import"./utils-d2XQ1MEC.js";import"./proxy-Ce0xXVdt.js";function p(){return r.jsx(e,{radius:5,fontSize:1.2,className:"font-medium leading-none",children:"pre-order • pre-order • pre-order • "})}export{p as SpinningTextBasic};

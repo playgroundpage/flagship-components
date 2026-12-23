@@ -1,0 +1,1 @@
+import{j as t}from"./index-BTS5f1Up.js";import{C as i}from"./compoundTag-DsqZB9IX.js";import"./tagRemoveButton-B_Ls5jVm.js";import"./functionUtils-BGFdVicR.js";function l(){return t.jsx("div",{style:{width:"100%"},children:t.jsx(i,{leftContent:"Region",fill:!0,children:"US East (N. Virginia)"})})}export{l as default};

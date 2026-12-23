@@ -1,0 +1,1 @@
+import{T as e}from"./Text-Bs3DIqjj.js";import{r as a,j as n}from"./index-DinP48vE.js";const m=a.forwardRef(function({children:r,styleAs:o="eyebrow",...s},t){return n.jsx(e,{as:"span",styleAs:o,ref:t,...s,children:r})});export{m as E};

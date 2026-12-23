@@ -1,0 +1,1 @@
+import{r as t}from"./index-CC7P92Le.js";import{N as e}from"./useRenderElement-CCRr51ki.js";const s=t.createContext({controlId:void 0,registerControlId:e,resetControlId:e,labelId:void 0,setLabelId:e,messageIds:[],setMessageIds:e,getDescriptionProps:o=>o});function n(){return t.useContext(s)}export{s as L,n as u};

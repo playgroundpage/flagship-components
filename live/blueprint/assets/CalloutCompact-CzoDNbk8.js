@@ -1,0 +1,1 @@
+import{j as t}from"./index-BTS5f1Up.js";import{C as a}from"./callout-YuMxqJ6K.js";function l(){return t.jsxs("div",{className:"stack",style:{width:"100%"},children:[t.jsx(a,{children:"This is a Callout with default padding."}),t.jsx(a,{compact:!0,children:"This Callout is more compact."})]})}export{l as default};

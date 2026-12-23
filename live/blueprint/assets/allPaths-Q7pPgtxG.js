@@ -1,0 +1,1 @@
+import{I as s}from"./index-Bck4KEe_.js";import{I as r}from"./index-W58HgMhY.js";import{eU as n,bC as c}from"./index-BTS5f1Up.js";function i(t,a){const o=n(t);return a===c.STANDARD?s[o]:r[o]}export{s as IconSvgPaths16,r as IconSvgPaths20,i as getIconPaths};

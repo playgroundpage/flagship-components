@@ -1,0 +1,1 @@
+import{r as m,aB as C,c as i,aC as n,aD as p,m as d,aE as N,aF as R,j as f,b as v}from"./index-BTS5f1Up.js";const x=m.forwardRef((a,s)=>{const{className:e,elevation:t=C.ZERO,interactive:r=!1,selected:o,compact:c,...l}=a,E=i(e,n,p(t),{[R]:r,[N]:c,[d]:o});return f.jsx("div",{className:E,ref:s,...l})});x.displayName=`${v}.Card`;export{x as C};

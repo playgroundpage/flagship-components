@@ -1,0 +1,1 @@
+import{r as s}from"./index-CC7P92Le.js";import{d as a}from"./useRenderElement-CCRr51ki.js";function c(n,d){const r=a(n.render);if(s.isValidElement(r)){const e=r.props;if(Object.hasOwn(e,"id"))return e.id??""}return n.id??d}function p(n,d,r){const e=c(n,d),o=e===d?void 0:e,t=s.useCallback(i=>r?.(i?o:void 0),[o,r]);return[e,t]}export{c as r,p as u};

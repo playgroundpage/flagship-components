@@ -1,0 +1,1 @@
+import{j as o}from"./index-DinP48vE.js";import{P as t}from"./Pill-ejPUIbC-.js";import"./useButton-C_SH_eJn.js";import"./makePrefixer-CBS7WdFM.js";import"./CheckmarkSolid-60mY7N5Q.js";import"./Icon-Cxu4VBdx.js";const i=()=>{console.log("clicked")},p=()=>o.jsx(t,{onClick:i,children:"Reserve seat"});export{p as Default};

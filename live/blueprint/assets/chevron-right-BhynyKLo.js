@@ -1,0 +1,1 @@
+import{r as n,j as r,S as s}from"./index-BTS5f1Up.js";const c=["M5.47 2.47a.75.75 0 0 1 1.06 0l5 5a.75.75 0 0 1 0 1.06l-5 5a.75.75 0 1 1-1.06-1.06L9.94 8 5.47 3.53a.75.75 0 0 1 0-1.06"],i=n.forwardRef((o,t)=>r.jsx(s,{iconName:"chevron-right",ref:t,...o,children:c.map((a,e)=>r.jsx("path",{d:a},e))}));i.displayName="Blueprint6.Icon.Next.ChevronRightIcon";export{i as C};

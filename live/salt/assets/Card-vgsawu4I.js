@@ -1,0 +1,169 @@
+import{c as o}from"./capitalize-BvaVwY7B.js";import{m as f}from"./makePrefixer-CBS7WdFM.js";import{h as u}from"./hasCardSection-B7O9alnU.js";import{r as g,u as x,a as y,j as w,c as m}from"./index-DinP48vE.js";var S=`/* Styles applied to the root element */
+.saltCard {
+  border-width: var(--saltCard-borderWidth, var(--salt-size-fixed-100));
+  border-style: var(--salt-borderStyle-solid);
+  border-color: var(--saltCard-borderColor, var(--card-borderColor));
+  padding: var(--saltCard-padding, var(--card-padding));
+  position: relative;
+  transition: box-shadow var(--salt-duration-instant) ease-in-out;
+  box-sizing: border-box;
+  border-radius: var(--saltCard-borderRadius, var(--salt-palette-corner, 0));
+  overflow: hidden;
+  --card-accent-color: var(--salt-sentiment-accent-background);
+  --card-borderColor: var(--salt-container-borderColor);
+  --card-borderColor-strong: var(--salt-container-bold-borderColor);
+  --card-borderColor-subtle: var(--salt-container-subtle-borderColor);
+  --card-padding: var(--salt-spacing-200);
+}
+
+.saltCard.saltCard-sectioned {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+@supports selector(:has(*)) {
+  .saltCard:has(> .saltCardHeader, > .saltCardContent, > .saltCardFooter) {
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+.saltCard-primary {
+  background: var(--saltCard-background, var(--salt-container-primary-background));
+}
+
+.saltCard-secondary {
+  background: var(--saltCard-background, var(--salt-container-secondary-background));
+}
+
+.saltCard-tertiary {
+  background: var(--saltCard-background, var(--salt-container-tertiary-background));
+}
+
+.saltCard-ghost {
+  background: var(--saltCard-background, var(--salt-container-ghost-background));
+  --card-borderColor: var(--salt-container-ghost-borderColor);
+  --card-borderColor-strong: var(--salt-container-ghost-bold-borderColor);
+  --card-borderColor-subtle: var(--salt-container-ghost-subtle-borderColor);
+}
+
+/* Styles applied when elevation="flat" */
+.saltCard-flat {
+  box-shadow: var(--saltCard-boxShadow-flat, none);
+}
+
+/* Styles applied when elevation="raised" */
+.saltCard-raised {
+  box-shadow: var(--saltCard-boxShadow, var(--salt-overlayable-shadow));
+}
+
+/* Styles applied when borderColor="strong" */
+.saltCard-borderColorStrong {
+  --card-borderColor: var(--card-borderColor-strong);
+}
+
+/* Styles applied when borderColor="subtle" */
+.saltCard-borderColorSubtle {
+  --card-borderColor: var(--card-borderColor-subtle);
+}
+
+/* Styles applied when borderColor="none" */
+.saltCard-borderColorNone {
+  --card-borderColor: transparent;
+}
+
+/* Styles applied to create accent */
+.saltCard-accent::after {
+  content: "";
+  position: absolute;
+  background-color: var(--saltCard-accent-color, var(--card-accent-color));
+}
+
+/* Styles applied to Card if \`accent="bottom"\` */
+.saltCard-accentBottom::after {
+  left: calc(-1 * var(--salt-size-fixed-100));
+  bottom: calc(-1 * var(--salt-size-fixed-100));
+  height: var(--salt-size-bar);
+  width: calc(100% + var(--salt-size-fixed-200));
+}
+
+/* Styles applied to Card if \`accent="left"\` */
+.saltCard-accentLeft::after {
+  left: calc(-1 * var(--salt-size-fixed-100));
+  top: calc(-1 * var(--salt-size-fixed-100));
+  height: calc(100% + var(--salt-size-fixed-200));
+  width: var(--salt-size-bar);
+}
+
+/* Styles applied to Card if \`accent="top"\` */
+.saltCard-accentTop::after {
+  left: calc(-1 * var(--salt-size-fixed-100));
+  top: calc(-1 * var(--salt-size-fixed-100));
+  height: var(--salt-size-bar);
+  width: calc(100% + var(--salt-size-fixed-200));
+}
+
+/* Styles applied to Card if \`accent="right"\` */
+.saltCard-accentRight::after {
+  right: calc(-1 * var(--salt-size-fixed-100));
+  top: calc(-1 * var(--salt-size-fixed-100));
+  height: calc(100% + var(--salt-size-fixed-200));
+  width: var(--salt-size-bar);
+}
+
+/* Deprecated interactable styles. Use InteractableCard instead. */
+
+/* Styles applied if \`interactable={true}\` */
+.saltCard-interactable {
+  display: block;
+  transition: none;
+}
+
+/* Styles applied on hover if \`interactable={true}\` */
+a:focus .saltCard-interactable,
+.saltCard-interactable:hover {
+  box-shadow: var(--saltCard-boxShadow-hover, var(--salt-overlayable-shadow-hover));
+  cursor: var(--saltCard-cursor-hover, var(--salt-cursor-hover));
+  border-color: var(--salt-actionable-accented-borderColor-hover);
+}
+
+/* Deprecated hoverable styles retained for backward compatibility. */
+@media (hover: hover) {
+  .saltCard-hoverable:not(.saltCard-disabled):hover {
+    box-shadow: var(--saltCard-boxShadow-hover, var(--salt-overlayable-shadow-hover));
+    border-color: var(--salt-actionable-accented-borderColor-hover);
+  }
+}
+
+/* Styles applied on active state if \`interactable={true}\` */
+.saltCard-interactable:active {
+  border-color: var(--salt-actionable-accented-borderColor-active);
+  box-shadow: var(--saltCard-boxShadow-active, var(--salt-overlayable-shadow-hover));
+  outline: var(--salt-focused-outline);
+  outline-offset: var(--salt-focused-outlineOffset);
+}
+
+/* Styles applied to disabled interactable states */
+a:focus .saltCard-interactable.saltCard-disabled,
+.saltCard-interactable.saltCard-disabled:hover,
+.saltCard-interactable.saltCard-disabled:active {
+  box-shadow: var(--saltCard-boxShadow-disabled, var(--salt-overlayable-shadow));
+}
+
+/* Styles applied if \`disabled={true}\` */
+.saltCard-disabled,
+.saltCard-disabled.saltCard-interactable,
+a:focus .saltCard-interactable.saltCard-disabled {
+  border-color: var(--salt-container-bold-borderColor-disabled);
+  color: var(--saltCard-color-disabled, var(--salt-content-primary-foreground-disabled));
+  cursor: var(--saltCard-cursor-disabled, var(--salt-cursor-disabled));
+  outline: none;
+}
+
+/* Styles applied to nested divs if \`disabled={true}\` */
+.saltCard-disabled div {
+  pointer-events: none;
+}
+`;const a=f("saltCard"),I=g.forwardRef(function(l,d){const{accent:r,borderColor:e,children:t,className:s,disabled:i,elevation:n="raised",interactable:c,hoverable:b,variant:v="primary",...C}=l,h=x();y({testId:"salt-card",css:S,window:h});const p=u(t);return w.jsx("div",{className:m(a(),a(v),e&&a(`borderColor${o(e)}`),{[a("accent")]:r,[a(`accent${o(r||"")}`)]:r,[a(n||"")]:n,[a("hoverable")]:b,[a("disabled")]:i,[a("interactable")]:c,[a("sectioned")]:p},s),ref:d,...C,children:t})});export{I as C};

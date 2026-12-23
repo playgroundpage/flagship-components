@@ -1,0 +1,1 @@
+import{j as e}from"./index-BTS5f1Up.js";import{C as r}from"./card-B4oxh0cr.js";function c(){return e.jsxs("div",{className:"stack",children:[e.jsx(r,{interactive:!0,onClick:()=>console.log("clicked card"),children:"This card is interactive. Hover and click it."}),e.jsx(r,{interactive:!0,selected:!0,children:"This card is selected."})]})}export{c as default};

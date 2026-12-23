@@ -1,0 +1,5 @@
+import{j as t}from"./index-CmF9vXqv.js";import{c as h}from"./utils-d2XQ1MEC.js";import{m as o}from"./proxy-Ce0xXVdt.js";const y={repeat:1/0,ease:"linear"},N={hidden:{opacity:1},visible:{opacity:1}};function A({children:a,duration:l=10,style:c,className:m,reverse:d=!1,fontSize:p=1,radius:f=5,transition:i,variants:n}){const s=a.split(""),v=s.length,u={...y,...i,duration:i?.duration??l},x={visible:{rotate:d?-360:360},...n?.container},S={...N,...n?.item};return t.jsxs(o.div,{className:h("relative",m),style:{...c},initial:"hidden",animate:"visible",variants:x,transition:u,children:[s.map((e,r)=>t.jsx(o.span,{"aria-hidden":"true",variants:S,className:"absolute left-1/2 top-1/2 inline-block",style:{"--index":r,"--total":v,"--font-size":p,"--radius":f,fontSize:"calc(var(--font-size, 2) * 1rem)",transform:`
+                  translate(-50%, -50%)
+                  rotate(calc(360deg / var(--total) * var(--index)))
+                  translateY(calc(var(--radius, 5) * -1ch))
+                `,transformOrigin:"center"},children:e},`${r}-${e}`)),t.jsx("span",{className:"sr-only",children:a})]})}export{A as S};

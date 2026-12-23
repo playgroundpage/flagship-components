@@ -1,0 +1,1 @@
+import{j as t}from"./index-CmF9vXqv.js";import{T as e}from"./text-roll-lDb3vQ1D.js";import"./proxy-Ce0xXVdt.js";function x(){return t.jsx(e,{className:"text-4xl text-black dark:text-white",children:"motion-primitives"})}export{x as TextRollBasic};

@@ -1,0 +1,1 @@
+import{j as a}from"./index-BTS5f1Up.js";import{C as r}from"./card-B4oxh0cr.js";function c(){return a.jsxs("div",{className:"stack",children:[a.jsx(r,{children:"This card has default padding."}),a.jsx(r,{compact:!0,children:"This card is more compact."})]})}export{c as default};

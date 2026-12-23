@@ -1,0 +1,1 @@
+import{r as s}from"./index-CC7P92Le.js";import{f as a}from"./useSetFieldFocused-Dt5oL7vw.js";import{u as f}from"./useRenderElement-CCRr51ki.js";import{u as n}from"./useFieldControl-BFbLOWqb.js";const F=s.forwardRef(function(r,t){const{state:e,ref:o,props:i}=n(r);return f("input",r,{ref:[t,o],state:e,props:i,stateAttributesMapping:a})});export{F};

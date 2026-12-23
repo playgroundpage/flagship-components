@@ -1,0 +1,1 @@
+import{r as e}from"./index-CC7P92Le.js";import{i as s}from"./useRenderElement-CCRr51ki.js";import{S as a}from"./formatErrorMessage-BJJHIwM_.js";const n=()=>()=>{},o=()=>!0,u=()=>!1;function c(){return a.useSyncExternalStore(n,o,u)}function d(){const[t,r]=e.useState(!1);return e.useEffect(()=>{r(!0)},[]),t}const f=s(18)?c:d;function p(){return!f()}export{p as u};

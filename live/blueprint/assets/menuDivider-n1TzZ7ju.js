@@ -1,0 +1,1 @@
+import{c as E,cE as c,cF as d,j as a,bE as n,b as o}from"./index-BTS5f1Up.js";const l=({className:e,title:s,titleId:r})=>{const i=E(s?c:d,e);return a.jsx("li",{className:i,role:"separator",children:s&&a.jsx(n,{id:r,children:s})})};l.displayName=`${o}.MenuDivider`;export{l as M};

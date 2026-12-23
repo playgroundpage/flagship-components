@@ -1,0 +1,1 @@
+import{j as e,g as t}from"./index-BTS5f1Up.js";function i(){return e.jsxs("div",{className:"group",children:[e.jsx(t,{children:"Default"}),e.jsx(t,{active:!0,children:"Active"}),e.jsx(t,{disabled:!0,children:"Disabled"}),e.jsx(t,{loading:!0,children:"Loading..."})]})}export{i as default};

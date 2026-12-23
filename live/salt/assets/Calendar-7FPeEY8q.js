@@ -1,0 +1,1 @@
+import{I as n}from"./Icon-Cxu4VBdx.js";import{r as t,j as a}from"./index-DinP48vE.js";const d=t.forwardRef(function(r,o){return a.jsx(n,{"data-testid":"CalendarIcon","aria-label":"calendar",viewBox:"0 0 12 12",ref:o,...r,children:a.jsx("path",{d:"M4 0v1h4V0h1v1h3v11H0V1h3V0zm7 4H1v7h10zM9 2H8v1h1zM4 2H3v1h1z"})})});export{d as C};

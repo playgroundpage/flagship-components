@@ -1,0 +1,189 @@
+import{u as j}from"./SemanticIconProvider-Co3YmJPe.js";import{m as R}from"./makePrefixer-CBS7WdFM.js";import{r as L}from"./renderProps-JItLlL_r.js";import{r as v,e as A,u as F,a as W,j as g,c as H}from"./index-DinP48vE.js";import{s as N}from"./index-Ds3TZUMG.js";function T(){return()=>{}}function C(){return N.useSyncExternalStore(T,()=>!0,()=>!1)}function p(a,t){return a?t?(a.src!==t&&(a.src=t),a.complete&&a.naturalWidth>0?"loaded":"loading"):"error":"pending"}function D({src:a,referrerPolicy:t,crossOrigin:r}){const d=C(),e=v.useRef(null),n=d?(e.current||(e.current=new Image),e.current):null,[s,o]=v.useState(()=>p(n,a));return A(()=>{o(p(n,a))},[n,a]),A(()=>{if(!n)return;const l=()=>o("loaded"),i=()=>o("error");return n.addEventListener("load",l),n.addEventListener("error",i),t&&(n.referrerPolicy=t),typeof r=="string"&&(n.crossOrigin=r),()=>{n.removeEventListener("load",l),n.removeEventListener("error",i)}},[n,r,t]),s}var U=`/* TODO: Remove hardcoded values - unitless notation-fontSize / size-base because Firefox can't do unit division  */
+.salt-density-high {
+  --avatar-fontSize-ratio: calc(8 / 20);
+}
+
+.salt-density-medium {
+  --avatar-fontSize-ratio: calc(10 / 28);
+}
+
+.salt-density-low {
+  --avatar-fontSize-ratio: calc(12 / 36);
+}
+
+.salt-density-touch {
+  --avatar-fontSize-ratio: calc(14 / 44);
+}
+
+.salt-density-mobile {
+  --avatar-fontSize-ratio: calc(12 / 44);
+}
+
+/* Default variables applied to the root element */
+.saltAvatar {
+  --avatar-size-multiplier: var(--saltAvatar-size-multiplier, 1);
+  --avatar-base-size: var(--salt-size-base);
+  --avatar-direct-fontSize: calc(var(--saltAvatar-size) * var(--avatar-fontSize-ratio) / var(--avatar-size-multiplier));
+  --avatar-base-fontSize: var(--saltAvatar-fontSize, var(--avatar-direct-fontSize, var(--salt-text-notation-fontSize)));
+  --avatar-container-size: var(--saltAvatar-size, calc(var(--avatar-base-size) * var(--avatar-size-multiplier)));
+  --avatar-fontSize: calc(var(--avatar-base-fontSize) * var(--avatar-size-multiplier));
+  /* Icon styling */
+  --saltIcon-size: calc(var(--avatar-container-size) / 2);
+}
+
+/* Style applied to the root element */
+.saltAvatar {
+  color: var(--saltAvatar-foreground, var(--salt-content-bold-foreground));
+  background: var(--saltAvatar-background, var(--avatar-background));
+  font-size: var(--avatar-fontSize);
+  line-height: var(--saltAvatar-lineHeight, var(--salt-text-notation-lineHeight));
+  font-family: var(--salt-text-fontFamily);
+  font-weight: var(--salt-text-notation-fontWeight);
+  letter-spacing: var(--salt-text-letterSpacing);
+  width: var(--avatar-container-size);
+  min-width: var(--avatar-container-size);
+  height: var(--avatar-container-size);
+  min-height: var(--avatar-container-size);
+  border-radius: var(--saltAvatar-borderRadius, var(--salt-palette-corner-strongest, 50%));
+  border: none;
+  padding: 0;
+  appearance: none;
+  -webkit-appearance: none;
+  text-decoration: none;
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  user-select: none;
+}
+
+.saltAvatar-entity {
+  border-radius: var(--salt-palette-corner-weak, 0);
+}
+
+.saltAvatar-accent {
+  --avatar-background: var(--salt-sentiment-accent-background);
+}
+
+.saltAvatar-category-1 {
+  --avatar-background: var(--salt-category-1-bold-background);
+}
+.saltAvatar-category-2 {
+  --avatar-background: var(--salt-category-2-bold-background);
+}
+
+.saltAvatar-category-3 {
+  --avatar-background: var(--salt-category-3-bold-background);
+}
+
+.saltAvatar-category-4 {
+  --avatar-background: var(--salt-category-4-bold-background);
+}
+
+.saltAvatar-category-5 {
+  --avatar-background: var(--salt-category-5-bold-background);
+}
+
+.saltAvatar-category-6 {
+  --avatar-background: var(--salt-category-6-bold-background);
+}
+
+.saltAvatar-category-7 {
+  --avatar-background: var(--salt-category-7-bold-background);
+}
+
+.saltAvatar-category-8 {
+  --avatar-background: var(--salt-category-8-bold-background);
+}
+
+.saltAvatar-category-9 {
+  --avatar-background: var(--salt-category-9-bold-background);
+}
+
+.saltAvatar-category-10 {
+  --avatar-background: var(--salt-category-10-bold-background);
+}
+.saltAvatar-category-11 {
+  --avatar-background: var(--salt-category-11-bold-background);
+}
+.saltAvatar-category-12 {
+  --avatar-background: var(--salt-category-12-bold-background);
+}
+.saltAvatar-category-13 {
+  --avatar-background: var(--salt-category-13-bold-background);
+}
+.saltAvatar-category-14 {
+  --avatar-background: var(--salt-category-14-bold-background);
+}
+.saltAvatar-category-15 {
+  --avatar-background: var(--salt-category-15-bold-background);
+}
+.saltAvatar-category-16 {
+  --avatar-background: var(--salt-category-16-bold-background);
+}
+.saltAvatar-category-17 {
+  --avatar-background: var(--salt-category-17-bold-background);
+}
+.saltAvatar-category-18 {
+  --avatar-background: var(--salt-category-18-bold-background);
+}
+.saltAvatar-category-19 {
+  --avatar-background: var(--salt-category-19-bold-background);
+}
+.saltAvatar-category-20 {
+  --avatar-background: var(--salt-category-20-bold-background);
+}
+
+.saltAvatar:has(img),
+.saltAvatar-withImage {
+  --avatar-background: none;
+}
+
+/* Style applied to the image/svg element. We specifically allow SVGs as the Avatar image to enable SVGs such as Flags to take up the full Avatar space */
+.saltAvatar > img,
+.saltAvatar > svg:not(.saltIcon) {
+  width: 100%;
+  height: 100%;
+}
+
+.saltAvatar:focus-visible {
+  outline-offset: var(--salt-spacing-fixed-100);
+}
+
+button.saltAvatar,
+a.saltAvatar {
+  cursor: var(--salt-cursor-hover);
+}
+
+button.saltAvatar:disabled {
+  cursor: var(--salt-cursor-disabled);
+}
+
+button.saltAvatar::after,
+a.saltAvatar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: transparent;
+}
+
+.saltAvatar[aria-expanded="true"][aria-haspopup="menu"]::after,
+.saltAvatar[aria-expanded="true"][aria-haspopup="dialog"]::after {
+  background: var(--salt-overlayable-background-hover);
+}
+
+@media (hover: hover) {
+  button.saltAvatar:hover::after,
+  a.saltAvatar:hover::after {
+    background: var(--salt-overlayable-background-hover);
+  }
+
+  button.saltAvatar:disabled:hover::after {
+    background: transparent;
+  }
+}
+`;const c=R("saltAvatar"),V=2,_=v.forwardRef(function(t,r){return L("div",{...t,ref:r})}),G=a=>a?.split(" ").slice(0,2).map(t=>t[0]).join("").toUpperCase(),J=v.forwardRef(function({className:t,children:r,color:d="accent",name:e,nameToInitials:n=G,kind:s="person",src:o,size:l=V,style:i,fallbackIcon:b,render:f,...k},h){const m=F(),{UserIcon:z,EntityIcon:S}=j(),x=b===void 0?g.jsx(s==="entity"?S:z,{"aria-hidden":!0}):b;W({testId:"salt-avatar",css:U,window:m});let u;const w={"--saltAvatar-size-multiplier":`${l}`,...i},y=D({src:o})==="loaded";y?u=g.jsx("img",{alt:"",src:o}):r!=null&&(u=r);const I=n(e),E=e?f?{"aria-label":e}:{role:"img","aria-label":e}:{};return g.jsx(_,{ref:h,render:f,style:w,className:H(c(),c(d),c(s),{[c("withImage")]:y},t),...E,...k,children:u||I||x})});export{J as A};

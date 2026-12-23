@@ -1,0 +1,1 @@
+import{j as r}from"./index-DinP48vE.js";import{C as o}from"./CircularProgress-DSY5PJrd.js";import"./Text-Bs3DIqjj.js";import"./makePrefixer-CBS7WdFM.js";const m=()=>r.jsx(o,{"aria-label":"Download",value:38});export{m as Circular};

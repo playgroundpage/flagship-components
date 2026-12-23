@@ -1,0 +1,1 @@
+import{j as e}from"./index-DQK5KKkS.js";import{T as r}from"./textarea-BgBd0-Rv.js";import"./index-BKEMurbe.js";function m(){return e.jsx(r,{placeholder:"Type your message here."})}export{m as default};

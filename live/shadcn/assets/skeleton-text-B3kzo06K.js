@@ -1,0 +1,1 @@
+import{j as s}from"./index-DQK5KKkS.js";import{S as l}from"./skeleton-Cv8MRN6Q.js";import"./index-BKEMurbe.js";function m(){return s.jsxs("div",{className:"flex w-full max-w-xs flex-col gap-2",children:[s.jsx(l,{className:"h-4 w-full"}),s.jsx(l,{className:"h-4 w-full"}),s.jsx(l,{className:"h-4 w-3/4"})]})}export{m as SkeletonText};

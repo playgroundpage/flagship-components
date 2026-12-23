@@ -1,0 +1,1 @@
+import{I as o}from"./Icon-Cxu4VBdx.js";import{r as i,j as e}from"./index-DinP48vE.js";const s=i.forwardRef(function(r,t){return e.jsx(o,{"data-testid":"FilterIcon","aria-label":"filter",viewBox:"0 0 12 12",ref:t,...r,children:e.jsx("path",{fillRule:"evenodd",d:"M7.5 7 12 0H0l4.5 7v5h3zm-1 4V6.706L10.168 1H1.832L5.5 6.706V11z",clipRule:"evenodd"})})});export{s as F};

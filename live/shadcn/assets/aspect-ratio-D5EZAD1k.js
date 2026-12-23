@@ -1,0 +1,1 @@
+import{j as o}from"./index-DQK5KKkS.js";import{c as r}from"./index-BKEMurbe.js";function c({ratio:t,className:a,...s}){return o.jsx("div",{"data-slot":"aspect-ratio",style:{"--ratio":t},className:r("relative aspect-(--ratio)",a),...s})}export{c as A};

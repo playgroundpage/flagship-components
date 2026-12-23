@@ -1,0 +1,1 @@
+import{j as e}from"./index-CmF9vXqv.js";import{T as r}from"./text-scramble-DzlZkmN-.js";import"./proxy-Ce0xXVdt.js";function s(){return e.jsx(r,{className:"font-mono text-sm uppercase",children:"Text Scramble"})}export{s as TextScrambleBasic};

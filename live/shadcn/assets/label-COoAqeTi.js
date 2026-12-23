@@ -1,0 +1,1 @@
+import{j as a}from"./index-DQK5KKkS.js";import{c as l}from"./index-BKEMurbe.js";function s({className:e,...t}){return a.jsx("label",{"data-slot":"label",className:l("cn-label flex items-center select-none group-data-[disabled=true]:pointer-events-none peer-disabled:cursor-not-allowed",e),...t})}export{s as L};

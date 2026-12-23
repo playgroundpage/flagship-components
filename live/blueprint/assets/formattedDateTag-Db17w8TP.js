@@ -1,0 +1,1 @@
+import{j as n}from"./index-BTS5f1Up.js";import{T as s}from"./tag-Oc005y8e.js";import{f as a}from"./datePickerContext-CycjYu45.js";const f=({date:t,showTime:r=!1})=>{const o=t==null,m=r?"PPPppp":"PPP";return n.jsx(s,{intent:o?"none":"primary",minimal:o,children:o?"No date":typeof t=="string"?t:a(t,m)})};export{f as F};

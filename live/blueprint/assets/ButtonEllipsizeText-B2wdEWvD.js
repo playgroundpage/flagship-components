@@ -1,0 +1,1 @@
+import{j as t,g as e}from"./index-BTS5f1Up.js";function l(){return t.jsx("div",{style:{display:"flex",maxWidth:300},children:t.jsx(e,{ellipsizeText:!0,children:"This is a very long button label that will be truncated"})})}export{l as default};

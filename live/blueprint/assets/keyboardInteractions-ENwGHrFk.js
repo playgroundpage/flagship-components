@@ -1,0 +1,1 @@
+import{bx as a,D as r}from"./index-BTS5f1Up.js";const o=" ";function f(t){const s=t.target;if(!(s instanceof Element))return!1;const n=t.key===o?`button, .${a}`:`button, a[href], .${a}`,e=s.closest(n);return e==null||!t.currentTarget.contains(e)?!1:!e.matches(`:disabled, .${r}`)}export{o as S,f as t};

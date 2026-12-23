@@ -1,0 +1,1 @@
+import{j as n,g as t}from"./index-BTS5f1Up.js";function e(){return n.jsxs("div",{className:"group",children:[n.jsx(t,{intent:"primary",children:"Primary"}),n.jsx(t,{intent:"success",children:"Success"}),n.jsx(t,{intent:"warning",children:"Warning"}),n.jsx(t,{intent:"danger",children:"Danger"})]})}export{e as default};

@@ -1,0 +1,1 @@
+import{r as n}from"./index-o5PeKlcI.js";const c={sm:"640px",md:"768px",lg:"1024px",xl:"1280px","2xl":"1536px"},i=s=>{const e=`(min-width: ${c[s]})`,a=n.useCallback(t=>{const r=window.matchMedia(e);return r.addEventListener("change",t),()=>r.removeEventListener("change",t)},[e]);return n.useSyncExternalStore(a,()=>window.matchMedia(e).matches,()=>!0)};export{i as u};

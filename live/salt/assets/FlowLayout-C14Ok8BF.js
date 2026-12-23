@@ -1,0 +1,1 @@
+import{F as s}from"./FlexLayout-Bt4AUeOo.js";import{r as e,j as u}from"./index-DinP48vE.js";const x=e.forwardRef(function({as:o,children:r,...t},a){return u.jsx(s,{as:o,direction:"row",ref:a,wrap:!0,...t,children:r})});export{x as F};

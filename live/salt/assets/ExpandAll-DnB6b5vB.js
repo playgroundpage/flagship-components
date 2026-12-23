@@ -1,0 +1,1 @@
+import{I as n}from"./Icon-Cxu4VBdx.js";import{r as t,j as a}from"./index-DinP48vE.js";const e=t.forwardRef(function(o,r){return a.jsx(n,{"data-testid":"ExpandAllIcon","aria-label":"expand all",viewBox:"0 0 12 12",ref:r,...o,children:a.jsx("path",{d:"M6 0 2 4l1 1 3-3 3 3 1-1zm0 12L2 8l1-1 3 3 3-3 1 1z"})})});export{e as E};

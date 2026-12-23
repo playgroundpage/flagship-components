@@ -1,0 +1,1 @@
+import{j as t}from"./index-BTS5f1Up.js";import{C as i}from"./callout-YuMxqJ6K.js";function s(){return t.jsx(i,{title:"Callout Title",children:"This is some descriptive content."})}export{s as default};

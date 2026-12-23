@@ -1,0 +1,1 @@
+import{f as t}from"./DialogPortal-CU0iI0s_.js";import{c as o,u as r}from"./reason-parts-BPnPjNU2.js";import{B as s}from"./popupHandle-CafPahRf.js";class n extends s{constructor(){super(t(),"Dialog",!1)}openWithPayload(a){const e=this.attachedStore;e!==null&&(e.set("payload",a),e.setOpen(!0,o(r)))}}function u(){return new n}export{n as D,u as c};

@@ -1,0 +1,1 @@
+import{I as t}from"./Icon-Cxu4VBdx.js";import{r as e,j as o}from"./index-DinP48vE.js";const i=e.forwardRef(function(r,n){return o.jsx(t,{"data-testid":"ChevronDownIcon","aria-label":"chevron down",viewBox:"0 0 12 12",ref:n,...r,children:o.jsx("path",{d:"M5.618 8.593 6 9l.382-.407L11 3.661 10.236 3 6 7.524 1.764 3 1 3.66z"})})});export{i as C};

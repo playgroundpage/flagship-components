@@ -1,0 +1,1 @@
+import{j as r}from"./index-BTS5f1Up.js";import{C as a}from"./cardList-h0vQpC8m.js";import{C as s}from"./card-B4oxh0cr.js";function n(){return r.jsxs(a,{style:{maxWidth:300},children:[r.jsx(s,{children:"Apples"}),r.jsx(s,{children:"Oranges"}),r.jsx(s,{children:"Bananas"})]})}export{n as default};

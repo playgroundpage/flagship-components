@@ -1,0 +1,1 @@
+import{j as t}from"./index-CmF9vXqv.js";import{T as e}from"./text-shimmer-wave-oGqx3LlC.js";import"./utils-d2XQ1MEC.js";import"./proxy-Ce0xXVdt.js";function n(){return t.jsx(e,{className:"font-mono text-sm",duration:1,children:"Generating code..."})}export{n as TextShimmerWaveBasic};

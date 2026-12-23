@@ -1,0 +1,1 @@
+import{I as o}from"./Icon-Cxu4VBdx.js";import{r as s,j as e}from"./index-DinP48vE.js";const i=s.forwardRef(function(t,a){return e.jsxs(o,{"data-testid":"PasteIcon","aria-label":"paste",viewBox:"0 0 12 12",ref:a,...t,children:[e.jsx("path",{d:"M3 1v1H2v9h8V2H9V1h2v11H1V1z"}),e.jsx("path",{fillRule:"evenodd",d:"M9 0H3v3h6zM8 1H4v1h4z",clipRule:"evenodd"})]})});export{i as P};

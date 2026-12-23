@@ -1,0 +1,1 @@
+import{r as n,c as p,bg as i,aU as m,F as C,j as N,b as R}from"./index-BTS5f1Up.js";const d=n.forwardRef((s,r)=>{const{children:a,className:o,fill:e,vertical:t,...l}=s,c=p(i,{[C]:e,[m]:t},o);return N.jsx("div",{role:"group",...l,ref:r,className:c,children:a})});d.displayName=`${R}.ControlGroup`;export{d as C};

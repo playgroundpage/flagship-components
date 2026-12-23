@@ -1,0 +1,5 @@
+import{j as r}from"./index-DMeyS2e5.js";import{r as o}from"./index-DF8DHxUs.js";import{S as t}from"./sample-frame-BhorBlC5.js";import{D as m}from"./surface-BC-qgYFa.js";import"./deferred-highlight-DJtgVrjp.js";import"./lazy-component-Cwz5aswY.js";import"./use-copy-to-clipboard-CIGcAI4v.js";import"./index-BmlrgKUz.js";import"./check-CLDS63FE.js";import"./createLucideIcon-DrQQlzkj.js";import"./copy-C0BDDifw.js";import"./x-Dt_18Zlz.js";import"./AssistantRuntimeProvider-q-wNF4t6.js";const a=`graph TD
+    A[Start] --> B{Is it working?}
+    B -->|Yes| C[Great!]
+    B -->|No| D[Debug]
+    D --> B`;function i(){const e=o(a,{bg:"var(--background)",fg:"var(--foreground)",muted:"var(--muted-foreground)",border:"var(--border)",accent:"var(--foreground)",transparent:!0});return r.jsx(t,{className:"bg-muted/40 h-100 overflow-hidden",children:r.jsx("div",{className:"flex h-full items-center justify-center [&_svg]:mx-auto [&_svg]:max-h-full",dangerouslySetInnerHTML:{__html:e}})})}function j(){return r.jsx(m,{children:r.jsx(i,{})})}export{j as AuiMermaidDiagramDemo};

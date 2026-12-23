@@ -1,0 +1,144 @@
+import{m as S}from"./makePrefixer-CBS7WdFM.js";import{u as k}from"./SemanticIconProvider-Co3YmJPe.js";import{j as t,r as j,u as C,a as E,c as d}from"./index-DinP48vE.js";import{r as B}from"./renderProps-JItLlL_r.js";const H=({expanded:i=!1,orientation:o="horizontal"})=>{const{ExpandGroupIcon:l,CollapseGroupIcon:n}=k(),e={vertical:{expanded:n,collapsed:l},horizontal:{expanded:n,collapsed:n}}[o][i?"expanded":"collapsed"];return t.jsx(e,{"aria-hidden":"true"})};var W=`.saltNavigationItem {
+  color: var(--salt-content-primary-foreground);
+  line-height: var(--salt-text-lineHeight);
+  font-family: var(--salt-text-fontFamily);
+  font-size: var(--salt-text-fontSize);
+  font-weight: var(--salt-text-fontWeight);
+  letter-spacing: var(--salt-text-letterSpacing);
+}
+
+/* Vars applied to root NavigationItem component */
+.saltNavigationItem-wrapper {
+  display: flex;
+  gap: var(--salt-spacing-100);
+  align-items: center;
+  position: relative;
+  background: none;
+  border: none;
+  font: inherit;
+  color: inherit;
+  text-decoration: none;
+  cursor: var(--salt-cursor-hover);
+  /* Hover off animation */
+  transition: all var(--salt-duration-instant) ease-in-out;
+  box-sizing: border-box;
+}
+
+/* Vars applied to NavigationItem component when root */
+.saltNavigationItem-rootItem {
+  font-weight: var(--salt-text-fontWeight-bolder);
+}
+
+/* Styles applied to NavigationItem icon */
+.saltNavigationItem-label .saltIcon {
+  top: var(--salt-spacing-25);
+}
+
+/* Styles applied when orientation = "horizontal" */
+.saltNavigationItem-horizontal {
+  min-height: calc(var(--salt-size-base) + var(--salt-spacing-100) * 2);
+  padding: 0 var(--salt-spacing-100);
+  width: fit-content;
+}
+
+/* Styles applied when orientation = "vertical" */
+.saltNavigationItem-vertical {
+  min-height: calc(var(--salt-size-base) + var(--salt-spacing-50) * 2);
+  padding-top: 0;
+  padding-bottom: 0;
+  padding-right: var(--salt-spacing-100);
+  padding-left: calc(var(--salt-spacing-300) * (min(var(--saltNavigationItem-level, 0) + 1, 2)));
+  width: 100%;
+}
+
+/* Styles applied to NavigationItem label */
+.saltNavigationItem-label {
+  padding-left: calc(var(--saltNavigationItem-level, 0) * var(--salt-spacing-100));
+  flex: 1;
+  text-align: left;
+  display: flex;
+  align-items: baseline;
+  gap: var(--salt-spacing-100);
+}
+
+/* Styles applied when orientation = "horizontal" */
+.saltNavigationItem-horizontal {
+  min-height: calc(var(--salt-size-base) + var(--salt-spacing-100) * 2);
+  padding: 0 var(--salt-spacing-100);
+  width: fit-content;
+}
+
+/* Styles applied when orientation = "vertical" */
+.saltNavigationItem-vertical {
+  --saltButton-margin: var(--salt-spacing-50) 0;
+
+  min-height: calc(var(--salt-size-base) + var(--salt-spacing-50) * 2);
+  padding-right: var(--salt-spacing-100);
+  padding-left: calc(var(--salt-spacing-300) * (min(var(--saltNavigationItem-level, 0) + 1, 2)));
+  width: 100%;
+}
+
+/* Styles applied to NavigationItem label */
+.saltNavigationItem-label {
+  padding-left: calc(var(--saltNavigationItem-level, 0) * var(--salt-spacing-100));
+  flex: 1;
+  text-align: left;
+  display: flex;
+  align-items: baseline;
+  gap: var(--salt-spacing-100);
+}
+
+/* Styles applied to NavigationItem Badge */
+.saltNavigationItem-label .saltBadge {
+  margin-left: auto;
+}
+
+/* Styles applied to NavigationItem when focus is visible */
+.saltNavigationItem-wrapper:focus-visible {
+  outline: var(--salt-focused-outline);
+}
+
+/* Styles applied to NavigationItem for non-keyboard focus */
+.saltNavigationItem-wrapper:focus:not(:focus-visible) {
+  outline: 0;
+}
+
+/* Styles applied to activation line */
+.saltNavigationItem-wrapper::after {
+  content: "";
+  position: absolute;
+  top: var(--salt-spacing-25);
+  left: 0;
+  display: block;
+}
+
+/* Styles applied to activation line when orientation = "horizontal" */
+.saltNavigationItem-horizontal::after {
+  width: 100%;
+  height: var(--salt-size-indicator);
+}
+
+/* Styles applied to activation line when orientation = "vertical" */
+.saltNavigationItem-vertical::after {
+  width: var(--salt-size-indicator);
+  left: var(--salt-spacing-25);
+  height: calc(100% - var(--salt-spacing-50));
+}
+
+/* Styles applied to activation line on hover  */
+.saltNavigationItem-wrapper:hover::after,
+.saltNavigationItem-wrapper:focus-visible::after {
+  background: var(--salt-navigable-indicator-hover);
+  /* Hover on animation */
+  transition: background var(--salt-duration-perceptible) ease-in-out;
+}
+
+/* Styles applied to activation line when item is active */
+.saltNavigationItem-active::after,
+.saltNavigationItem-active:hover::after,
+.saltNavigationItem-active:focus::after {
+  background: var(--salt-navigable-accent-indicator-active);
+  /* Hover on animation */
+  transition: background var(--salt-duration-perceptible) ease-in-out;
+}
+`;function A(i){return B("a",i)}const a=S("saltNavigationItem"),F=j.forwardRef(function(o,l){const{active:n,blurActive:e,render:m,children:f,className:h,expanded:c=!1,href:v,orientation:p="horizontal",parent:u,level:g=0,onExpand:s,style:I,"aria-controls":N,...b}=o,x=C();E({testId:"salt-navigation-item",css:W,window:x});const w={...I,"--saltNavigationItem-level":`${g}`},r=v!==void 0,y=z=>{s?.(z)};return t.jsx("div",{ref:l,className:d(a(),h),style:w,...b,children:t.jsxs(A,{className:d(a("wrapper"),{[a("active")]:n||e,[a("blurActive")]:e,[a("rootItem")]:g===0},a(p)),render:m??(r?void 0:t.jsx("button",{type:"button"})),"aria-expanded":r?void 0:c,"aria-controls":N,onClick:y,"aria-current":r&&n?"page":void 0,href:v,children:[t.jsx("span",{className:a("label"),children:f}),u?t.jsx(H,{expanded:c,orientation:p}):null]})})});export{F as N};

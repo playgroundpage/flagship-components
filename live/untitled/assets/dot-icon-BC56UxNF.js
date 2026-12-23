@@ -1,0 +1,1 @@
+import{j as c}from"./index-o5PeKlcI.js";const o={sm:{wh:8,c:4,r:2.5},md:{wh:10,c:5,r:4}},n=({size:r="md",...t})=>c.jsx("svg",{width:o[r].wh,height:o[r].wh,viewBox:`0 0 ${o[r].wh} ${o[r].wh}`,fill:"none",...t,children:c.jsx("circle",{cx:o[r].c,cy:o[r].c,r:o[r].r,fill:"currentColor",stroke:"currentColor"})});export{n as D};

@@ -1,0 +1,1 @@
+import{c as t}from"./range.shared-D_l1y3nE.js";function u(n,r){return Math.floor(t(r,0,Math.max(0,n.length-1)))}function a(n,r){if(n.length!==0)return n[u(n,r)]}function e(n,r){return r>0?t(n/r*100,0,100):0}function f(n){return Math.round(n*10)/10}function c(n,r){return r>0?Math.floor(t(n,0,r)):0}export{f as a,c as b,a as c,u as i,e as p};

@@ -1,0 +1,1 @@
+import{j as r}from"./index-CmF9vXqv.js";import{T as t}from"./text-effect-CjCeKp-0.js";import"./utils-d2XQ1MEC.js";import"./proxy-Ce0xXVdt.js";import"./index-B8WVOYGk.js";function f(){return r.jsx(t,{per:"char",preset:"fade",children:"Animate your ideas with motion-primitives"})}export{f as TextEffectPerChar};

@@ -1,0 +1,1 @@
+import{h as $}from"./useKeyboard-Cm-AWw0v.js";import{$ as o}from"./useHover-IVEdoZ2D.js";import{r as u}from"./index-CPgNA43z.js";function m(f,r,t,a){let c=o(t),e=t==null;u.useEffect(()=>{if(!(e||f.current==null))return $(f.current,r,c,a)},[f,r,a,e])}export{m as $};

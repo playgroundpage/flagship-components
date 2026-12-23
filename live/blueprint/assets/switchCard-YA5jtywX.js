@@ -1,0 +1,1 @@
+import{r as t,c as o,bR as c,j as e,b as m}from"./index-BTS5f1Up.js";import{C as i}from"./controlCard-nGnhjPu9.js";const C=t.forwardRef((s,a)=>{const r=o(s.className,c);return e.jsx(i,{...s,className:r,controlKind:"switch",ref:a})});C.displayName=`${m}.SwitchCard`;export{C as S};

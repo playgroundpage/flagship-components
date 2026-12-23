@@ -1,0 +1,1 @@
+import{j as e}from"./index-CPgNA43z.js";import{a as t}from"./Heading-DcZJ3u9F.js";import{$ as o}from"./Text-DmEOM8sd.js";function n(r){return e.jsx(t,{...r})}function x(r){return e.jsx(o,{...r})}export{n as H,x as T};

@@ -1,0 +1,1 @@
+import{j as o}from"./index-CPgNA43z.js";import{b as c,c as a}from"./ColorSwatchPicker-COpOVT2g.js";import{C as e}from"./ColorSwatch-xrKxhkXb.js";function m({children:r,...t}){return o.jsx(c,{...t,children:r})}function n(r){return o.jsx(a,{...r,children:o.jsx(e,{})})}export{m as C,n as a};

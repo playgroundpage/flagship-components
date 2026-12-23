@@ -1,0 +1,1 @@
+import{r as a}from"./index-CC7P92Le.js";import{u as i}from"./useRenderElement-CCRr51ki.js";import{u as n}from"./useInitialLiveRegionTextMutation-BiKQmea9.js";const x=a.forwardRef(function(e,t){const{render:l,className:m,style:c,children:r,...o}=e,s=n();return i("div",e,{ref:[t,s],props:[{children:r,role:"status","aria-live":"polite","aria-atomic":!0},o]})});export{x as C};

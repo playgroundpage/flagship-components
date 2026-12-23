@@ -1,0 +1,1 @@
+import{j as s}from"./index-DinP48vE.js";import{T as t}from"./Text-Bs3DIqjj.js";import"./makePrefixer-CBS7WdFM.js";const o=()=>s.jsx(t,{as:"p",styleAs:"h1",children:"This paragraph is styled as a H1"});export{o as Styling};

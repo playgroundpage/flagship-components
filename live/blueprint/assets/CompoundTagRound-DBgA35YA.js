@@ -1,0 +1,1 @@
+import{j as o}from"./index-BTS5f1Up.js";import{C as t}from"./compoundTag-DsqZB9IX.js";import"./tagRemoveButton-B_Ls5jVm.js";import"./functionUtils-BGFdVicR.js";function i(){return o.jsxs("div",{className:"group",children:[o.jsx(t,{leftContent:"City",round:!0,children:"London"}),o.jsx(t,{leftContent:"City",round:!0,intent:"success",children:"New York"})]})}export{i as default};

@@ -1,0 +1,1 @@
+import{o as s}from"./ownerWindow-DZ2govts.js";import{r as i}from"./index-DinP48vE.js";function v({ref:r,onResize:t}){i.useEffect(()=>{const e=r?.current;if(!e)return;const n=new(s(e)).ResizeObserver(o=>{requestAnimationFrame(()=>{o.length!==0&&t()})});return n.observe(e),()=>{e&&n.unobserve(e)}},[r,t])}export{v as u};

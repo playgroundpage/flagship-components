@@ -1,0 +1,1 @@
+import{f as r}from"./formatErrorMessage-BJJHIwM_.js";import{r as o}from"./index-CC7P92Le.js";const s=o.createContext(void 0);function f(e=!1){const t=o.useContext(s);if(!t&&!e)throw new Error(r(86));return t}export{s as F,f as u};

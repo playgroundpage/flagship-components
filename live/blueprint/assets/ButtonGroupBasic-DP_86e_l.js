@@ -1,0 +1,1 @@
+import{j as r,g as t}from"./index-BTS5f1Up.js";import{B as o}from"./buttonGroup-DaSf3ncZ.js";function e(){return r.jsxs(o,{children:[r.jsx(t,{children:"One"}),r.jsx(t,{children:"Two"}),r.jsx(t,{children:"Three"})]})}export{e as default};

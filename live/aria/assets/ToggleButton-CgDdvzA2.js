@@ -1,0 +1,1 @@
+import{j as t}from"./index-CPgNA43z.js";import{f as r}from"./filterDOMProps-B8HZuVJU.js";import{$ as o}from"./ToggleButton-CFEdKME3.js";function i(a){return t.jsx(o,{...a,className:"react-aria-ToggleButton button-base","data-variant":a.variant||"primary",children:r(a.children,e=>t.jsx("span",{children:e}))})}export{i as T};

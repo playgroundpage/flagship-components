@@ -1,0 +1,1 @@
+import{j as t}from"./index-DinP48vE.js";import{S as i}from"./Slider-NnETV2Cd.js";import"./useFormFieldProps-BYidiYeV.js";import"./useControlled-C4ZDwDBQ.js";import"./makePrefixer-CBS7WdFM.js";import"./Text-Bs3DIqjj.js";const a=()=>t.jsx(i,{style:{width:"80%"},disabled:!0,minLabel:"0",maxLabel:"100"});export{a as Disabled};

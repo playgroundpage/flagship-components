@@ -1,0 +1,1 @@
+import{j as o}from"./index-BTS5f1Up.js";import{C as t}from"./compoundTag-DsqZB9IX.js";import"./tagRemoveButton-B_Ls5jVm.js";import"./functionUtils-BGFdVicR.js";function a(){return o.jsx(t,{leftContent:"Key",children:"Value"})}export{a as default};

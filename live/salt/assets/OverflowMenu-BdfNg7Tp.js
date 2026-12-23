@@ -1,0 +1,1 @@
+import{I as n}from"./Icon-Cxu4VBdx.js";import{r as t,j as o}from"./index-DinP48vE.js";const c=t.forwardRef(function(r,e){return o.jsx(n,{"data-testid":"OverflowMenuIcon","aria-label":"overflow menu",viewBox:"0 0 12 12",ref:e,...r,children:o.jsx("path",{d:"M1 5h2v2H1zm4 0h2v2H5zm6 0H9v2h2z"})})});export{c as O};

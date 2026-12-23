@@ -1,0 +1,1 @@
+import{j as t}from"./index-DinP48vE.js";import{S as i}from"./Switch-BWqfolLe.js";import"./useFormFieldProps-BYidiYeV.js";import"./makePrefixer-CBS7WdFM.js";import"./useControlled-C4ZDwDBQ.js";import"./CheckmarkSolid-60mY7N5Q.js";import"./Icon-Cxu4VBdx.js";const l=()=>t.jsx(i,{label:"Disabled",disabled:!0});export{l as Disabled};

@@ -1,0 +1,1 @@
+import{r as a}from"./index-CC7P92Le.js";import{u as s}from"./formatErrorMessage-BJJHIwM_.js";import{u}from"./useStableCallback-D7YDHHsY.js";function m(r,o){const t=a.useRef(r),e=u(o);s(()=>{t.current!==r&&e(t.current),t.current=r},[r,e])}export{m as u};

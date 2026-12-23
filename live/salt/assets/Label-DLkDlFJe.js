@@ -1,0 +1,1 @@
+import{T as o}from"./Text-Bs3DIqjj.js";import{r as s,j as e}from"./index-DinP48vE.js";const n=s.forwardRef(function({children:r,...t},a){return e.jsx(o,{as:"label",ref:a,...t,children:r})});export{n as L};

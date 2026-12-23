@@ -1,0 +1,1 @@
+import{j as r,bz as s,g as n}from"./index-BTS5f1Up.js";import{C as a}from"./card-B4oxh0cr.js";function e(){return r.jsxs(a,{children:[r.jsx(s,{children:"Adventure Awaits"}),r.jsx("p",{children:"Embark on an epic journey across uncharted lands. This card outlines your mission."}),r.jsx(n,{intent:"primary",children:"Start Journey"})]})}export{e as default};

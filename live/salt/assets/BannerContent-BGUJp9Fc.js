@@ -1,0 +1,70 @@
+import{S as v}from"./StatusIndicator-Bl2Ot79r.js";import{m as l}from"./makePrefixer-CBS7WdFM.js";import{r as i,u as d,a as c,j as o,c as b}from"./index-DinP48vE.js";var B=`/* Styles applied to root component */
+.saltBanner {
+  --banner-background: var(--salt-container-primary-background);
+
+  background: var(--saltBanner-background, var(--banner-background));
+  border-color: var(--saltBanner-borderColor, var(--banner-borderColor));
+  border-width: var(--saltBanner-borderWidth, var(--salt-size-fixed-100));
+  border-style: var(--saltBanner-borderStyle, var(--salt-borderStyle-solid));
+  border-radius: var(--saltBanner-borderRadius, var(--salt-palette-corner, 0));
+  box-sizing: border-box;
+  display: inline-flex;
+  gap: var(--salt-spacing-75);
+  padding: var(--saltBanner-padding, var(--salt-spacing-50) var(--salt-spacing-100));
+  width: 100%;
+  min-height: calc(var(--salt-size-base) + var(--salt-spacing-100));
+
+  font-family: var(--salt-text-fontFamily);
+  font-size: var(--salt-text-fontSize);
+  font-weight: var(--salt-text-fontWeight);
+  line-height: var(--salt-text-lineHeight);
+  letter-spacing: var(--salt-text-letterSpacing);
+  color: var(--salt-content-primary-foreground);
+}
+
+/* Styles applied to icon */
+.saltBanner-icon.saltIcon {
+  min-height: var(--salt-size-base);
+}
+
+/* Styles applied when state = "info" */
+.saltBanner-info {
+  --banner-borderColor: var(--salt-status-info-borderColor);
+}
+
+/* Styles applied when state = "error" */
+.saltBanner-error {
+  --banner-borderColor: var(--salt-status-error-borderColor);
+}
+
+/* Styles applied when state = "warning" */
+.saltBanner-warning {
+  --banner-borderColor: var(--salt-status-warning-borderColor);
+}
+
+/* Styles applied when state = "success" */
+.saltBanner-success {
+  --banner-borderColor: var(--salt-status-success-borderColor);
+}
+
+.saltBanner-secondary.saltBanner-info {
+  --banner-background: var(--salt-status-info-background);
+}
+
+.saltBanner-secondary.saltBanner-error {
+  --banner-background: var(--salt-status-error-background);
+}
+
+.saltBanner-secondary.saltBanner-warning {
+  --banner-background: var(--salt-status-warning-background);
+}
+
+.saltBanner-secondary.saltBanner-success {
+  --banner-background: var(--salt-status-success-background);
+}
+`;const a=l("saltBanner"),x=i.forwardRef(function({children:r,className:e,variant:t="primary",status:n="info",...s},g){const p=d();return c({testId:"salt-banner",css:B,window:p}),o.jsxs("div",{className:b(a(),a(n),a(t),e),ref:g,...s,children:[o.jsx(v,{"aria-hidden":!0,status:n,className:a("icon")}),r]})});var f=`/* Styles applied to BannerContent */
+.saltBannerContent {
+  flex: 1 0;
+  margin: var(--salt-spacing-75) 0;
+}
+`;const m=l("saltBannerContent"),C=i.forwardRef(function(r,e){const{className:t,...n}=r,s=d();return c({testId:"salt-banner-content",css:f,window:s}),o.jsx("div",{className:b(m(),t),...n,ref:e})});export{x as B,C as a};

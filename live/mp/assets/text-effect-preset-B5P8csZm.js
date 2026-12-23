@@ -1,0 +1,1 @@
+import{j as t}from"./index-CmF9vXqv.js";import{T as r}from"./text-effect-CjCeKp-0.js";import"./utils-d2XQ1MEC.js";import"./proxy-Ce0xXVdt.js";import"./index-B8WVOYGk.js";function p(){return t.jsx(r,{per:"word",as:"h3",preset:"slide",children:"Animate your ideas with motion-primitives"})}export{p as TextEffectWithPreset};

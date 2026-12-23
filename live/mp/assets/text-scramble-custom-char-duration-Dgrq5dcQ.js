@@ -1,0 +1,1 @@
+import{j as t}from"./index-CmF9vXqv.js";import{T as r}from"./text-scramble-DzlZkmN-.js";import"./proxy-Ce0xXVdt.js";function m(){return t.jsx(r,{className:"font-mono text-sm",duration:1.2,characterSet:". ",children:"Generating the interface..."})}export{m as TextScrambleCustomCharacterDuration};

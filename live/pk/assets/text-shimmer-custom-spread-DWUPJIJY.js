@@ -1,0 +1,1 @@
+import{j as e}from"./index-Dp_OZhUB.js";import{T as s}from"./text-shimmer-Dsxbbwjx.js";import"./utils-CLIlvrWG.js";function i(){return e.jsxs("div",{className:"flex flex-col gap-4",children:[e.jsx(s,{spread:5,className:"text-sm",children:"Loading components"}),e.jsx(s,{spread:40,className:"text-sm",children:"Establishing connection"})]})}export{i as TextShimmerCustomSpread};

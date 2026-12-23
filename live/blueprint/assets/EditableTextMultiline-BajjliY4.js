@@ -1,0 +1,1 @@
+import{j as e}from"./index-BTS5f1Up.js";import{E as t}from"./editableText-Cu-9okoS.js";function n(){return e.jsx(t,{multiline:!0,minLines:3,maxLines:5,placeholder:"Click to edit multiple lines..."})}export{n as default};

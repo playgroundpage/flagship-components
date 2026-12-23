@@ -1,0 +1,1 @@
+import{j as e}from"./index-BTS5f1Up.js";import{C as r}from"./compoundTag-DsqZB9IX.js";import"./tagRemoveButton-B_Ls5jVm.js";import"./functionUtils-BGFdVicR.js";function s(){return e.jsxs("div",{className:"group center",children:[e.jsx(r,{leftContent:"Size",children:"Medium"}),e.jsx(r,{leftContent:"Size",size:"large",children:"Large"})]})}export{s as default};

@@ -1,0 +1,1 @@
+import{j as e,g as s}from"./index-BTS5f1Up.js";function r(){return e.jsxs("div",{className:"group center",children:[e.jsx(s,{size:"small",children:"Small"}),e.jsx(s,{size:"medium",children:"Medium"}),e.jsx(s,{size:"large",children:"Large"})]})}export{r as default};

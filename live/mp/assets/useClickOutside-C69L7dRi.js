@@ -1,0 +1,1 @@
+import{r}from"./index-CmF9vXqv.js";function s(t,n){r.useEffect(()=>{const e=o=>{!t||!t.current||t.current.contains(o.target)||n(o)};return document.addEventListener("mousedown",e),document.addEventListener("touchstart",e),()=>{document.removeEventListener("mousedown",e),document.removeEventListener("touchstart",e)}},[t,n])}export{s as u};

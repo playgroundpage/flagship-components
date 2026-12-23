@@ -1,0 +1,1 @@
+import{j as e}from"./index-CPgNA43z.js";import{m as n,a as o,b as m}from"./DateField-DilcMEhv.js";import{L as x,D as d,a as j}from"./Form-C09AfOOa.js";function f({label:s,description:r,errorMessage:a,...i}){return e.jsxs(n,{...i,children:[e.jsx(x,{children:s}),e.jsx(o,{children:t=>e.jsx(m,{segment:t})}),r&&e.jsx(d,{children:r}),e.jsx(j,{children:a})]})}export{f as T};

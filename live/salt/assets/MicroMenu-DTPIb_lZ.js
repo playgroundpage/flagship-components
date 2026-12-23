@@ -1,0 +1,1 @@
+import{I as t}from"./Icon-Cxu4VBdx.js";import{r as e,j as o}from"./index-DinP48vE.js";const s=e.forwardRef(function(r,n){return o.jsx(t,{"data-testid":"MicroMenuIcon","aria-label":"micro menu",viewBox:"0 0 12 12",ref:n,...r,children:o.jsx("path",{d:"M5 11V9h2v2zm0-4V5h2v2zm0-6v2h2V1z"})})});export{s as M};

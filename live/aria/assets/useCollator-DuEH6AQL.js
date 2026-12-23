@@ -1,0 +1,1 @@
+import{a as f}from"./I18nProvider-Bqz3xB9P.js";let a=new Map;function d(e){let{locale:r}=f(),t=r+(e?Object.entries(e).sort((l,$)=>l[0]<$[0]?-1:1).join():"");if(a.has(t))return a.get(t);let c=new Intl.Collator(r,e);return a.set(t,c),c}export{d as $};

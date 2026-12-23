@@ -1,0 +1,1 @@
+import{j as e}from"./index-CmF9vXqv.js";import{T as t}from"./text-effect-CjCeKp-0.js";import"./utils-d2XQ1MEC.js";import"./proxy-Ce0xXVdt.js";import"./index-B8WVOYGk.js";function s(){return e.jsx(t,{preset:"fade-in-blur",speedReveal:1.1,speedSegment:.3,children:"Animate your ideas with motion-primitives."})}export{s as TextEffectSpeed};

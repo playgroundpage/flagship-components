@@ -1,0 +1,1 @@
+import{u as i}from"./formatErrorMessage-BJJHIwM_.js";import{u as f}from"./useBaseUiId-BcsJFuEa.js";import{r as o}from"./resolveRenderedId-CZd30BSe.js";function m(n,d){const r=f(n.id),e=o(n,r)||void 0;return i(()=>{if(e!==void 0)return d(e),()=>{d(u=>u===e?void 0:u)}},[e,d]),e}export{m as u};

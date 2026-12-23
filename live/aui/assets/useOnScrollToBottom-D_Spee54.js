@@ -1,0 +1,1 @@
+import{c as s,g as n,f as a}from"./AssistantRuntimeProvider-q-wNF4t6.js";import"./Primitive-Bso0_rlj.js";import{u as f}from"./index-DyeFCjuR.js";const T=r=>{const o=s(4),t=f(r),e=n(m);let c,l;o[0]!==t||o[1]!==e?(c=()=>e(t),l=[e,t],o[0]=t,o[1]=e,o[2]=c,o[3]=l):(c=o[2],l=o[3]),a(c,l)};function m(r){return r.onScrollToBottom}export{T as u};

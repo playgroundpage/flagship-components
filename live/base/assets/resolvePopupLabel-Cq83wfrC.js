@@ -1,0 +1,1 @@
+import{r as o}from"./index-CC7P92Le.js";import{d as t}from"./useRenderElement-CCRr51ki.js";function u(e,r,d){const l=t(e.render),n=o.isValidElement(l)?l.props:void 0,i=e["aria-label"]??n?.["aria-label"];let a=e["aria-labelledby"]??n?.["aria-labelledby"];return a==null&&!i&&(a=r?r.id||void 0:d||void 0),a}export{u as r};

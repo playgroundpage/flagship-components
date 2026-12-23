@@ -1,0 +1,1 @@
+import{c,ba as i,aE as l,r as m,b as o}from"./index-BTS5f1Up.js";const D=({className:s,compact:a=!1,tagName:e="div",...r})=>{const t=c(i,{[l]:a},s);return m.createElement(e,{...r,className:t})};D.displayName=`${o}.Divider`;export{D};

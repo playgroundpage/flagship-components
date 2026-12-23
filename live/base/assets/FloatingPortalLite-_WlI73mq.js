@@ -1,0 +1,1 @@
+import{r as s}from"./index-CC7P92Le.js";import{k as i}from"./FloatingPortal-BP30GSbl.js";const F=s.forwardRef(function(r,t){const{children:e,container:o,className:c,render:f,style:m,...a}=r,{subtree:n}=i({container:o,ref:t,componentProps:r,elementProps:a,children:e});return n});export{F};

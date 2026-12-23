@@ -1,0 +1,1 @@
+import{I as a}from"./Icon-Cxu4VBdx.js";import{r,j as e}from"./index-DinP48vE.js";const c=r.forwardRef(function(s,o){return e.jsx(a,{"data-testid":"MessageIcon","aria-label":"message",viewBox:"0 0 12 12",ref:o,...s,children:e.jsx("path",{fillRule:"evenodd",d:"M12 1H0v10h12zM1 2.504V2h10v.504L6 6.368zm0 1.264V10h10V3.768L6 7.632z",clipRule:"evenodd"})})});export{c as M};

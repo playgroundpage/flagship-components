@@ -1,0 +1,1 @@
+import{I as a}from"./Icon-Cxu4VBdx.js";import{r as e,j as r}from"./index-DinP48vE.js";const c=e.forwardRef(function(o,t){return r.jsx(a,{"data-testid":"ArrowLeftIcon","aria-label":"arrow left",viewBox:"0 0 12 12",ref:t,...o,children:r.jsx("path",{d:"M12 6.5v-1H1.915l3.147-3.146-.708-.707L0 6l4.353 4.354.707-.707L1.914 6.5z"})})});export{c as A};

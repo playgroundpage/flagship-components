@@ -1,0 +1,1 @@
+import{I as o}from"./Icon-Cxu4VBdx.js";import{r as t,j as e}from"./index-DinP48vE.js";const i=t.forwardRef(function(r,a){return e.jsx(o,{"data-testid":"SearchIcon","aria-label":"search",viewBox:"0 0 12 12",ref:a,...r,children:e.jsx("path",{fillRule:"evenodd",d:"M8 9a5 5 0 1 1 1-1l3 3-1 1zm1-4a4 4 0 1 1-8 0 4 4 0 0 1 8 0",clipRule:"evenodd"})})});export{i as S};

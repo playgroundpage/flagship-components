@@ -1,0 +1,1 @@
+import{j as t}from"./index-Dp_OZhUB.js";import{T as m}from"./text-shimmer-Dsxbbwjx.js";import"./utils-CLIlvrWG.js";function s(){return t.jsx(m,{className:"text-sm",children:"Calculating tokens"})}export{s as TextShimmerBasic};
