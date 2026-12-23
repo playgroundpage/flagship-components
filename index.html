@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flagship component index</title>
+<meta name="claude:search" content="A searchable index of enterprise-grade UI components from twelve libraries, grouped by pattern with working specimens. Compare implementations, licences and install commands, then collect picks with notes into a flagship project and copy a build brief. White workspace with a petrol search band. Also called a component library browser or design system finder.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1719);--ink:light-dark(#10201f,#eaf2f1);--soft:light-dark(#566665,#9db0ae);--line:light-dark(#d5dddc,#26393b);--tray:light-dark(#edf1f0,#122326);--face:light-dark(#fff,#1a2f32);--field:light-dark(#0b4a50,#07383d);--hot:light-dark(#d33a10,#ff7a52);--on:light-dark(#fff,#1b0a04);--deep:light-dark(#0b4a50,#7fd0d3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.1;letter-spacing:-.015em;font-weight:600;text-wrap:balance}
+button,input,textarea,select{font:inherit;color:inherit}button{cursor:pointer}a{color:var(--deep)}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.w{max-width:1272px;margin:auto;padding-inline:16px}[hidden]{display:none!important}
+.btn{min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-weight:500}
+.btn.p{background:var(--hot);border-color:var(--hot);color:var(--on)}.btn.on{border-color:var(--hot);color:var(--hot)}
+.scroll{overflow-x:auto}.muted{color:var(--soft)}.sm{font-size:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap">
+</head><body>
+<style>
+header{background:var(--field);color:#fff;padding:24px 0 0}
+header h1{font-size:clamp(30px,5vw,46px)}header p{color:#c8dfdf;margin:8px 0 18px;max-width:60ch}
+#q{width:100%;height:58px;border:0;border-radius:10px;padding:0 18px;font-size:18px;background:#fff;color:#10201f}
+#q::placeholder{color:#5c6b6a}
+nav{display:flex;gap:22px;margin-top:14px}nav a{color:#c8dfdf;text-decoration:none;padding:11px 0;min-height:46px;border-bottom:3px solid transparent;font-weight:500}
+nav a[aria-current]{color:#fff;border-color:#ff7a52}
+</style>
+<header><div class="w"><h1>Flagship component index</h1><p id="sub">Search every library at once, compare who does it best, then collect what your project has to beat.</p>
+<input id="q" type="search" placeholder="Try “approval” or “blotter”" aria-label="Search components" autocomplete="off">
+<nav aria-label="Views"><a href="#index">Index</a><a href="#project">Project <span id="cnt"></span></a><a href="#libraries">Libraries</a></nav></div></header>
+<style>
+.chips{display:flex;gap:8px;padding:16px 0 4px;overflow-x:auto;scrollbar-width:none}.chips button{flex:none;min-height:44px;padding:0 15px;border-radius:22px;border:1px solid var(--line);background:none;font-size:15px}
+.chips [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#fams{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:26px 18px;padding:16px 0 40px}
+.fam{position:relative}.fam h3{font-size:18px;margin-top:11px}.fam h3 button{all:unset;cursor:pointer}.fam h3 button::after{content:"";position:absolute;inset:0;border-radius:12px}
+.fam h3 button:focus-visible::after{outline:3px solid var(--hot);outline-offset:3px}
+.tray{height:178px;border-radius:12px;background:var(--tray);display:grid;place-items:center;overflow:hidden;transition:background .2s}.fam:hover .tray{background:light-dark(#dfe8e7,#183034)}
+.tray>.s{width:236px}
+.s{font-size:13px;line-height:1.35;color:var(--ink)}
+.f{background:var(--face);border:1px solid var(--line);border-radius:8px;box-shadow:0 1px 2px #0b2a2c14,0 10px 24px -12px #0b2a2c40}
+.s .r{display:flex;align-items:center;gap:8px;padding:7px 10px}.s .r+.r{border-top:1px solid var(--line)}.s .x{margin-left:auto}
+.s .sel{background:var(--deep);color:var(--bg);border-radius:5px}.s small{font-size:13px;color:var(--soft)}
+.s table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}.s td,.s th{padding:5px 9px;text-align:right;border-bottom:1px solid var(--line);font-weight:400}.s td:first-child,.s th:first-child{text-align:left}.s th{color:var(--soft)}
+.s .b{display:inline-flex;align-items:center;justify-content:center;min-height:30px;padding:0 12px;border-radius:6px;border:1px solid var(--line);background:var(--face);font-size:13px}.s .b.k{background:var(--deep);color:var(--bg);border-color:transparent}
+.s input:not([type=checkbox],[type=radio],[type=range],[type=color]),.s select,.s textarea{width:100%;font-size:13px;min-height:34px;border:1px solid var(--line);border-radius:7px;background:var(--face);padding:5px 10px}
+.s input{accent-color:var(--deep)}.s .bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden}.s .bar i{display:block;height:100%;background:var(--deep)}
+.s .up{color:light-dark(#0a7050,#61d3a8)}.s .dn{color:light-dark(#b3261e,#ff938a)}.s .add{background:light-dark(#d9f0e4,#133b2d)}.s .del{background:light-dark(#fadfdc,#46201d)}
+.s code{font:13px/1.6 ui-monospace,Menlo,monospace}.s .dot{width:9px;height:9px;border-radius:50%;background:var(--hot);flex:none}.s .dot.g{background:light-dark(#0a7050,#61d3a8)}.s .dot.o{background:none;border:1.5px solid var(--soft)}
+.s svg{display:block;width:100%}.s details{padding:8px 11px}.s details+details{border-top:1px solid var(--line)}.s summary{cursor:pointer;font-weight:500}
+.sh{animation:sh 1.8s linear infinite;background:linear-gradient(90deg,var(--soft) 35%,var(--ink) 50%,var(--soft) 65%) 0/200%;-webkit-background-clip:text;background-clip:text;color:transparent}@keyframes sh{from{background-position:200% 0}to{background-position:0 0}}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;padding:8px;gap:2px 0}.cal span{padding:3px 0}.cal .in{background:var(--tray)}.cal .e{background:var(--deep);color:var(--bg);border-radius:5px}
+.hd{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding:22px 0 8px}.hd h2{font-size:24px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.row b{font-weight:600}.row .a{display:flex;gap:8px}
+.row a.btn{display:inline-flex;align-items:center;text-decoration:none;color:inherit}
+.cmd{grid-column:1/-1;display:flex;gap:8px;align-items:center;background:var(--tray);border-radius:8px;padding-left:12px}.cmd code{flex:1;overflow-x:auto;white-space:nowrap;font:13px ui-monospace,Menlo,monospace;padding:10px 0}.cmd button{border:0;background:none;min-height:44px;padding:0 14px;font-size:14px;font-weight:600;color:var(--deep)}
+@media(max-width:560px){.row{grid-template-columns:minmax(0,1fr)}.row .a .btn{flex:1;justify-content:center}}
+</style>
+<main class="w">
+<section id="v-index"><div class="chips" id="cats" role="group" aria-label="Category"></div><div class="chips" id="libsf" role="group" aria-label="Library" style="padding-top:6px"></div>
+<div id="fams"></div>
+<div class="hd"><h2 id="lt">All components</h2><span class="muted sm" id="ln"></span></div><div id="list"></div><p style="padding:18px 0 50px"><button class="btn" id="more">Show more</button></p>
+<p class="muted sm" style="padding-bottom:40px">Specimens are neutral drawings of each pattern, not the libraries’ own rendering. Open the docs to see the real thing. Sample values are invented.</p></section>
+<style>
+#v-project{padding:26px 0 60px}#pn{border:0;border-bottom:1px solid var(--line);background:none;font-size:clamp(26px,4vw,36px);font-weight:600;width:100%;padding:4px 0;letter-spacing:-.015em}
+.bar2{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 8px}
+.grp{padding:22px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px}.grp .tray{height:190px}.grp h3{font-size:20px;margin:0 0 6px}
+.pick{padding:14px 0;border-top:1px solid var(--line)}.pick:first-child{border:0;padding-top:0}.pick .t{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between}
+.seg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:10px 0}.seg button{flex:1;border:0;background:none;min-height:44px;font-size:15px}.seg [aria-pressed=true]{background:var(--deep);color:var(--bg)}
+textarea.n{width:100%;min-height:66px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:10px 12px;resize:vertical}
+.start{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:22px}.start button{text-align:left;padding:18px;border:0;border-radius:12px;background:var(--tray)}.start b{display:block;font-size:18px;margin-bottom:6px}
+#brief{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 ui-monospace,Menlo,monospace;background:var(--tray);padding:18px;border-radius:12px;max-height:60vh;overflow:auto}
+@media(max-width:720px){.grp{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="v-project" hidden><input id="pn" aria-label="Project name" value="Untitled flagship"><div class="bar2"><button class="btn p" id="cb">Copy build brief</button><button class="btn" id="sb">Preview brief</button><span class="muted sm" id="st" role="status"></span></div><pre id="brief" hidden tabindex="0"></pre><div id="proj"></div></section>
+<style>
+#v-libraries{padding:22px 0 60px}.lib{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr) minmax(0,1.1fr) 90px;gap:4px 24px;padding:20px 0;border-bottom:1px solid var(--line)}.lib h3{font-size:21px}.lib .big{font-size:30px;font-weight:600;line-height:1;text-align:right}
+@media(max-width:720px){.lib{grid-template-columns:minmax(0,1fr) auto}.lib>div:nth-child(2),.lib>div:nth-child(3){grid-column:1/-1}.lib .big{grid-column:2;grid-row:1}}
+</style>
+<section id="v-libraries" hidden><h2 style="font-size:28px">What’s indexed</h2><div id="libs"></div><p style="padding-top:22px;max-width:68ch"><b>Paid kits, kept as links only:</b> <a href="https://tailwindcss.com/plus">Tailwind Plus</a> and <a href="https://alignui.com">AlignUI</a>. Their components sit behind a licence, so they aren’t indexed here.</p><p class="muted sm" style="padding-top:12px;max-width:68ch">Indexed 23 December 2026 from public repositories and documentation. Licences are as stated in each repository. Check terms before you ship or redistribute anything.</p></section>
+</main>
+<style>
+dialog{border:0;padding:0;background:var(--bg);color:var(--ink);width:min(920px,100%);max-width:100%;max-height:92dvh;border-radius:16px;overflow:auto;overscroll-behavior:contain}dialog::backdrop{background:#04181bb3}
+.dt{background:var(--tray);padding:40px 16px;display:grid;place-items:center;min-height:270px}.dt .s{width:min(100%,300px);zoom:1.15}
+.dc{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;background:var(--bg);padding:10px 12px 10px 20px;border-bottom:1px solid var(--line)}.dc h2{font-size:22px}
+.db{padding:20px}.db ul{margin:8px 0 22px;padding-left:20px;max-width:66ch}.db li{margin:5px 0}
+@media(max-width:600px){dialog{margin:auto 0 0;border-radius:16px 16px 0 0}}
+</style>
+<dialog id="d" aria-labelledby="dh"><div class="dc"><h2 id="dh"></h2><button class="btn" id="dx">Close</button></div><div class="dt" id="ds"></div><div class="db"><h3>What a flagship version gets right</h3><ul id="dp"></ul><div id="di"></div></div></dialog>
+<script src="data.js"></script>
+<script src="families.js"></script>
+<script src="app.js"></script>
+</body></html>
